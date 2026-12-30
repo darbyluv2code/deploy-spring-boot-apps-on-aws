@@ -1,5 +1,7 @@
 # Deploy Spring Boot 4 Java Apps Online to Amazon Cloud (AWS)
 
+**Updated to Spring Boot 4.2 and Java 25**
+
 [![Build Status](https://github.com/darbyluv2code/deploy-spring-boot-apps-on-aws/actions/workflows/build.yml/badge.svg)](https://github.com/darbyluv2code/deploy-spring-boot-apps-on-aws/actions/workflows/build.yml)
 
 Source code for the course: [Deploy Spring Boot 4 Java Apps Online to Amazon Cloud (AWS)](https://www.luv2code.com/deploy-spring-boot-4-github)
